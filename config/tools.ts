@@ -132,6 +132,15 @@ export const tools: Tool[] = [
     url: 'https://zenvideo.qq.com',
   },
 
+  {
+    id: '24',
+    name: 'LobbyClip',
+    icon: '/placeholder.svg',
+    category: 'AI视频',
+    description: '两张人物或宠物照片制作短双人视频，视频按次付费；照片布局预览与 PNG 下载免费免登录',
+    url: 'https://www.lobbyclip.com/',
+  },
+
   // AI Audio
   {
     id: '15',
